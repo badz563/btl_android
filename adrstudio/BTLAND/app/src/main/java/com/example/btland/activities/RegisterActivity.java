@@ -76,5 +76,6 @@ public class RegisterActivity extends AppCompatActivity {
                                 Toast.makeText(this, "Lưu user thất bại", Toast.LENGTH_SHORT).show();
                             });
                 });
+
     }
 }

@@ -12,17 +12,6 @@ public class User {
     public User() {
     }
 
-    public User(String userId, String name, String email, String phone,
-                String avatarUrl, boolean isAdmin, boolean isBanned) {
-        this.userId = userId;
-        this.name = name;
-        this.email = email;
-        this.phone = phone;
-        this.avatarUrl = avatarUrl;
-        this.isAdmin = isAdmin;
-        this.isBanned = isBanned;
-    }
-
     public String getUserId() {
         return userId;
     }

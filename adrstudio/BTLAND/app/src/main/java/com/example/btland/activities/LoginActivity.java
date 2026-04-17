@@ -26,6 +26,7 @@ public class LoginActivity extends AppCompatActivity {
         auth = FirebaseAuth.getInstance();
         db = FirebaseFirestore.getInstance();
 
+
         binding.btnLogin.setOnClickListener(v -> {
             String email = binding.edtEmail.getText().toString().trim();
             String password = binding.edtPassword.getText().toString().trim();
@@ -61,5 +62,6 @@ public class LoginActivity extends AppCompatActivity {
                                 );
                     });
         });
+
     }
 }
